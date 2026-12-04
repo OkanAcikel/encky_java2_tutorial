@@ -1,0 +1,35 @@
+import java.util.ArrayList;
+
+
+
+
+public class Main
+{
+	public static void main(String[] args) {
+		
+
+
+ArrayList<String> liste = new ArrayList<>();
+
+liste.add("Brot");
+liste.add("Broetchen");
+liste.add("Brot");
+liste.add("Broetchen");
+liste.add("Brot");
+liste.add("Broetchen");
+liste.add("Brot");
+liste.add("Broetchen");
+liste.add("Brot");
+liste.add("Broetchen");
+liste.add("Brot");
+liste.add("Broetchen");
+liste.add("Brot");
+liste.add("Broetchen");
+liste.add("Brot");
+liste.add("Broetchen");
+
+System.out.println(liste.get(7));
+	}
+	
+	
+}
